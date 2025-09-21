@@ -1,0 +1,735 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6E063AC1282CF950000EC4CC /* MorseTranslateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E063AC0282CF950000EC4CC /* MorseTranslateApp.swift */; };
+		6E063AC3282CF950000EC4CC /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E063AC2282CF950000EC4CC /* AppView.swift */; };
+		6E063AC5282CF952000EC4CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E063AC4282CF952000EC4CC /* Assets.xcassets */; };
+		6E063AC8282CF952000EC4CC /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E063AC7282CF952000EC4CC /* Preview Assets.xcassets */; };
+		6E063AD2282CF9F1000EC4CC /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E063AD1282CF9F1000EC4CC /* AboutView.swift */; };
+		6E063AD6282CFA45000EC4CC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E063AD5282CFA45000EC4CC /* AppModel.swift */; };
+		6E3DE41B2874104A005C138E /* Ю.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E3DE41A2874104A005C138E /* Ю.wav */; };
+		6E4F9BF428868A0F0091D157 /* Ï.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E4F9BF328868A0F0091D157 /* Ï.wav */; };
+		6E4F9BF628868DBE0091D157 /* TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E4F9BF528868DBE0091D157 /* TableView.swift */; };
+		6E73D95B2862107D00393DF5 /* ¿.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E73D95A2862107D00393DF5 /* ¿.wav */; };
+		6E73D95D286212A000393DF5 /* ¡.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E73D95C286212A000393DF5 /* ¡.wav */; };
+		6E73D95F2862157300393DF5 /* Á.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E73D95E2862157300393DF5 /* Á.wav */; };
+		6E79A7BB2879C92F00CB638E /* Ä.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E79A7B92879C92F00CB638E /* Ä.wav */; };
+		6E79A7BC2879C92F00CB638E /* Ö.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6E79A7BA2879C92F00CB638E /* Ö.wav */; };
+		6E80B44C2889E4A900A7B372 /* EnglishTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E80B44B2889E4A900A7B372 /* EnglishTableView.swift */; };
+		6E80B44E2889E54800A7B372 /* SpanishTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E80B44D2889E54800A7B372 /* SpanishTableView.swift */; };
+		6E80B4502889E9AF00A7B372 /* RussianTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E80B44F2889E9AF00A7B372 /* RussianTableView.swift */; };
+		6E80B4522889EDD300A7B372 /* UkranianTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E80B4512889EDD300A7B372 /* UkranianTableView.swift */; };
+		6E8E879B284F238D00F36711 /* TranslateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8E879A284F238D00F36711 /* TranslateView.swift */; };
+		6EA46D292859D12F005ADB5F /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 6EA46D2B2859D12F005ADB5F /* Localizable.strings */; };
+		6EA4FFC4285898640074E9AE /* É.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EA4FFC1285898640074E9AE /* É.wav */; };
+		6EA4FFC6285898640074E9AE /* Ó.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EA4FFC3285898640074E9AE /* Ó.wav */; };
+		6EA6B3422850849C00A0B7C5 /* ).wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EA6B3402850849C00A0B7C5 /* ).wav */; };
+		6EA6B3432850849C00A0B7C5 /* (.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EA6B3412850849C00A0B7C5 /* (.wav */; };
+		6EA6B34528508A2900A0B7C5 /* Ç.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EA6B34428508A2900A0B7C5 /* Ç.wav */; };
+		6EDB5F4B28537BFC00866328 /* EnglishKeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDB5F4A28537BFC00866328 /* EnglishKeyboardView.swift */; };
+		6EDB5F4D28537E2000866328 /* SpanishKeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDB5F4C28537E2000866328 /* SpanishKeyboardView.swift */; };
+		6EDB5F4F2853839400866328 /* RussianKeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDB5F4E2853839400866328 /* RussianKeyboardView.swift */; };
+		6EDB5F512853852500866328 /* UkranianKeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDB5F502853852500866328 /* UkranianKeyboardView.swift */; };
+		6EEB41022834CCA70060C9E7 /* С.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40C52834CCA70060C9E7 /* С.wav */; };
+		6EEB41032834CCA70060C9E7 /* Р.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40C62834CCA70060C9E7 /* Р.wav */; };
+		6EEB41052834CCA70060C9E7 /* Т.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40C82834CCA70060C9E7 /* Т.wav */; };
+		6EEB41062834CCA70060C9E7 /* _.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40C92834CCA70060C9E7 /* _.wav */; };
+		6EEB41072834CCA70060C9E7 /* У.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40CA2834CCA70060C9E7 /* У.wav */; };
+		6EEB41082834CCA70060C9E7 /* Ч.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40CB2834CCA70060C9E7 /* Ч.wav */; };
+		6EEB41092834CCA70060C9E7 /* Dot.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40CC2834CCA70060C9E7 /* Dot.wav */; };
+		6EEB410A2834CCA70060C9E7 /* Ц.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40CD2834CCA70060C9E7 /* Ц.wav */; };
+		6EEB410B2834CCA70060C9E7 /* Ф.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40CE2834CCA70060C9E7 /* Ф.wav */; };
+		6EEB410C2834CCA70060C9E7 /* Х.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40CF2834CCA70060C9E7 /* Х.wav */; };
+		6EEB410D2834CCA70060C9E7 /* Е.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D02834CCA70060C9E7 /* Е.wav */; };
+		6EEB410E2834CCA70060C9E7 /* Slash.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D12834CCA70060C9E7 /* Slash.wav */; };
+		6EEB41102834CCA70060C9E7 /* Д.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D32834CCA70060C9E7 /* Д.wav */; };
+		6EEB41112834CCA70060C9E7 /* Ж.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D42834CCA70060C9E7 /* Ж.wav */; };
+		6EEB41122834CCA70060C9E7 /* +.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D52834CCA70060C9E7 /* +.wav */; };
+		6EEB41132834CCA70060C9E7 /* =.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D62834CCA70060C9E7 /* =.wav */; };
+		6EEB41142834CCA70060C9E7 /* З.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D72834CCA70060C9E7 /* З.wav */; };
+		6EEB41152834CCA70060C9E7 /* Г.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D82834CCA70060C9E7 /* Г.wav */; };
+		6EEB41162834CCA70060C9E7 /* 9.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40D92834CCA70060C9E7 /* 9.wav */; };
+		6EEB41172834CCA70060C9E7 /* 8.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40DA2834CCA70060C9E7 /* 8.wav */; };
+		6EEB41182834CCA70060C9E7 /* В.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40DB2834CCA70060C9E7 /* В.wav */; };
+		6EEB41192834CCA70060C9E7 /* А.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40DC2834CCA70060C9E7 /* А.wav */; };
+		6EEB411A2834CCA70060C9E7 /* -.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40DD2834CCA70060C9E7 /* -.wav */; };
+		6EEB411B2834CCA70060C9E7 /* ,.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40DE2834CCA70060C9E7 /* ,.wav */; };
+		6EEB411C2834CCA70060C9E7 /* ;.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40DF2834CCA70060C9E7 /* ;.wav */; };
+		6EEB411D2834CCA70060C9E7 /* Б.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E02834CCA70060C9E7 /* Б.wav */; };
+		6EEB411E2834CCA70060C9E7 /* М.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E12834CCA70060C9E7 /* М.wav */; };
+		6EEB411F2834CCA70060C9E7 /* 6.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E22834CCA70060C9E7 /* 6.wav */; };
+		6EEB41202834CCA70060C9E7 /* !.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E32834CCA70060C9E7 /* !.wav */; };
+		6EEB41212834CCA70060C9E7 /* 7.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E42834CCA70060C9E7 /* 7.wav */; };
+		6EEB41222834CCA70060C9E7 /* Н.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E52834CCA70060C9E7 /* Н.wav */; };
+		6EEB41242834CCA70060C9E7 /* П.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E72834CCA70060C9E7 /* П.wav */; };
+		6EEB41252834CCA70060C9E7 /* 5.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E82834CCA70060C9E7 /* 5.wav */; };
+		6EEB41262834CCA70060C9E7 /* Quotes.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40E92834CCA70060C9E7 /* Quotes.wav */; };
+		6EEB41272834CCA70060C9E7 /* 4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40EA2834CCA70060C9E7 /* 4.wav */; };
+		6EEB41282834CCA70060C9E7 /* О.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40EB2834CCA70060C9E7 /* О.wav */; };
+		6EEB41292834CCA70060C9E7 /* К.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40EC2834CCA70060C9E7 /* К.wav */; };
+		6EEB412A2834CCA70060C9E7 /* 0.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40ED2834CCA70060C9E7 /* 0.wav */; };
+		6EEB412B2834CCA70060C9E7 /* 1.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40EE2834CCA70060C9E7 /* 1.wav */; };
+		6EEB412C2834CCA70060C9E7 /* Question.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40EF2834CCA70060C9E7 /* Question.wav */; };
+		6EEB412D2834CCA70060C9E7 /* &.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F02834CCA70060C9E7 /* &.wav */; };
+		6EEB412E2834CCA70060C9E7 /* Л.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F12834CCA70060C9E7 /* Л.wav */; };
+		6EEB412F2834CCA70060C9E7 /* $.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F22834CCA70060C9E7 /* $.wav */; };
+		6EEB41302834CCA70060C9E7 /* 3.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F32834CCA70060C9E7 /* 3.wav */; };
+		6EEB41312834CCA70060C9E7 /* 2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F42834CCA70060C9E7 /* 2.wav */; };
+		6EEB41322834CCA70060C9E7 /* И.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F52834CCA70060C9E7 /* И.wav */; };
+		6EEB41332834CCA70060C9E7 /* Ш.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F62834CCA70060C9E7 /* Ш.wav */; };
+		6EEB41342834CCA70060C9E7 /* Щ.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F72834CCA70060C9E7 /* Щ.wav */; };
+		6EEB41352834CCA70060C9E7 /* Й.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F82834CCA70060C9E7 /* Й.wav */; };
+		6EEB41362834CCA70060C9E7 /* Ы.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40F92834CCA70060C9E7 /* Ы.wav */; };
+		6EEB41372834CCA70060C9E7 /* @.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40FA2834CCA70060C9E7 /* @.wav */; };
+		6EEB41382834CCA70060C9E7 /* Ъ.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40FB2834CCA70060C9E7 /* Ъ.wav */; };
+		6EEB413A2834CCA70060C9E7 /* Colon.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40FD2834CCA70060C9E7 /* Colon.wav */; };
+		6EEB413B2834CCA70060C9E7 /* Я.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40FE2834CCA70060C9E7 /* Я.wav */; };
+		6EEB413C2834CCA70060C9E7 /* Э.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB40FF2834CCA70060C9E7 /* Э.wav */; };
+		6EEB413D2834CCA70060C9E7 /* Ь.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB41002834CCA70060C9E7 /* Ь.wav */; };
+		6EEB413E2834CCA70060C9E7 /* Apostrophe.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6EEB41012834CCA70060C9E7 /* Apostrophe.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6E063ABD282CF950000EC4CC /* MorseTranslate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MorseTranslate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E063AC0282CF950000EC4CC /* MorseTranslateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorseTranslateApp.swift; sourceTree = "<group>"; };
+		6E063AC2282CF950000EC4CC /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppView.swift; sourceTree = "<group>"; };
+		6E063AC4282CF952000EC4CC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6E063AC7282CF952000EC4CC /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		6E063AD1282CF9F1000EC4CC /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		6E063AD5282CFA45000EC4CC /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		6E3DE41A2874104A005C138E /* Ю.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ю.wav"; sourceTree = "<group>"; };
+		6E4F9BF328868A0F0091D157 /* Ï.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ï.wav"; sourceTree = "<group>"; };
+		6E4F9BF528868DBE0091D157 /* TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableView.swift; sourceTree = "<group>"; };
+		6E73D95928620CEF00393DF5 /* uk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = uk; path = uk.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6E73D95A2862107D00393DF5 /* ¿.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "¿.wav"; sourceTree = "<group>"; };
+		6E73D95C286212A000393DF5 /* ¡.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "¡.wav"; sourceTree = "<group>"; };
+		6E73D95E2862157300393DF5 /* Á.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Á.wav"; sourceTree = "<group>"; };
+		6E79A7B92879C92F00CB638E /* Ä.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ä.wav"; sourceTree = "<group>"; };
+		6E79A7BA2879C92F00CB638E /* Ö.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ö.wav"; sourceTree = "<group>"; };
+		6E80B44B2889E4A900A7B372 /* EnglishTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnglishTableView.swift; sourceTree = "<group>"; };
+		6E80B44D2889E54800A7B372 /* SpanishTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpanishTableView.swift; sourceTree = "<group>"; };
+		6E80B44F2889E9AF00A7B372 /* RussianTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RussianTableView.swift; sourceTree = "<group>"; };
+		6E80B4512889EDD300A7B372 /* UkranianTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UkranianTableView.swift; sourceTree = "<group>"; };
+		6E8E879A284F238D00F36711 /* TranslateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslateView.swift; sourceTree = "<group>"; };
+		6EA46D2A2859D12F005ADB5F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6EA46D2C2859D131005ADB5F /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6EA4FFC1285898640074E9AE /* É.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "É.wav"; sourceTree = "<group>"; };
+		6EA4FFC3285898640074E9AE /* Ó.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ó.wav"; sourceTree = "<group>"; };
+		6EA6B3402850849C00A0B7C5 /* ).wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ").wav"; sourceTree = "<group>"; };
+		6EA6B3412850849C00A0B7C5 /* (.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "(.wav"; sourceTree = "<group>"; };
+		6EA6B34428508A2900A0B7C5 /* Ç.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ç.wav"; sourceTree = "<group>"; };
+		6EDB5F4A28537BFC00866328 /* EnglishKeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnglishKeyboardView.swift; sourceTree = "<group>"; };
+		6EDB5F4C28537E2000866328 /* SpanishKeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpanishKeyboardView.swift; sourceTree = "<group>"; };
+		6EDB5F4E2853839400866328 /* RussianKeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RussianKeyboardView.swift; sourceTree = "<group>"; };
+		6EDB5F502853852500866328 /* UkranianKeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UkranianKeyboardView.swift; sourceTree = "<group>"; };
+		6EEB40C52834CCA70060C9E7 /* С.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "С.wav"; sourceTree = "<group>"; };
+		6EEB40C62834CCA70060C9E7 /* Р.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Р.wav"; sourceTree = "<group>"; };
+		6EEB40C82834CCA70060C9E7 /* Т.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Т.wav"; sourceTree = "<group>"; };
+		6EEB40C92834CCA70060C9E7 /* _.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = _.wav; sourceTree = "<group>"; };
+		6EEB40CA2834CCA70060C9E7 /* У.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "У.wav"; sourceTree = "<group>"; };
+		6EEB40CB2834CCA70060C9E7 /* Ч.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ч.wav"; sourceTree = "<group>"; };
+		6EEB40CC2834CCA70060C9E7 /* Dot.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Dot.wav; sourceTree = "<group>"; };
+		6EEB40CD2834CCA70060C9E7 /* Ц.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ц.wav"; sourceTree = "<group>"; };
+		6EEB40CE2834CCA70060C9E7 /* Ф.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ф.wav"; sourceTree = "<group>"; };
+		6EEB40CF2834CCA70060C9E7 /* Х.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Х.wav"; sourceTree = "<group>"; };
+		6EEB40D02834CCA70060C9E7 /* Е.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Е.wav"; sourceTree = "<group>"; };
+		6EEB40D12834CCA70060C9E7 /* Slash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Slash.wav; sourceTree = "<group>"; };
+		6EEB40D32834CCA70060C9E7 /* Д.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Д.wav"; sourceTree = "<group>"; };
+		6EEB40D42834CCA70060C9E7 /* Ж.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ж.wav"; sourceTree = "<group>"; };
+		6EEB40D52834CCA70060C9E7 /* +.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "+.wav"; sourceTree = "<group>"; };
+		6EEB40D62834CCA70060C9E7 /* =.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "=.wav"; sourceTree = "<group>"; };
+		6EEB40D72834CCA70060C9E7 /* З.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "З.wav"; sourceTree = "<group>"; };
+		6EEB40D82834CCA70060C9E7 /* Г.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Г.wav"; sourceTree = "<group>"; };
+		6EEB40D92834CCA70060C9E7 /* 9.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 9.wav; sourceTree = "<group>"; };
+		6EEB40DA2834CCA70060C9E7 /* 8.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 8.wav; sourceTree = "<group>"; };
+		6EEB40DB2834CCA70060C9E7 /* В.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "В.wav"; sourceTree = "<group>"; };
+		6EEB40DC2834CCA70060C9E7 /* А.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "А.wav"; sourceTree = "<group>"; };
+		6EEB40DD2834CCA70060C9E7 /* -.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "-.wav"; sourceTree = "<group>"; };
+		6EEB40DE2834CCA70060C9E7 /* ,.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ",.wav"; sourceTree = "<group>"; };
+		6EEB40DF2834CCA70060C9E7 /* ;.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ";.wav"; sourceTree = "<group>"; };
+		6EEB40E02834CCA70060C9E7 /* Б.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Б.wav"; sourceTree = "<group>"; };
+		6EEB40E12834CCA70060C9E7 /* М.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "М.wav"; sourceTree = "<group>"; };
+		6EEB40E22834CCA70060C9E7 /* 6.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 6.wav; sourceTree = "<group>"; };
+		6EEB40E32834CCA70060C9E7 /* !.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "!.wav"; sourceTree = "<group>"; };
+		6EEB40E42834CCA70060C9E7 /* 7.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 7.wav; sourceTree = "<group>"; };
+		6EEB40E52834CCA70060C9E7 /* Н.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Н.wav"; sourceTree = "<group>"; };
+		6EEB40E72834CCA70060C9E7 /* П.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "П.wav"; sourceTree = "<group>"; };
+		6EEB40E82834CCA70060C9E7 /* 5.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 5.wav; sourceTree = "<group>"; };
+		6EEB40E92834CCA70060C9E7 /* Quotes.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Quotes.wav; sourceTree = "<group>"; };
+		6EEB40EA2834CCA70060C9E7 /* 4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 4.wav; sourceTree = "<group>"; };
+		6EEB40EB2834CCA70060C9E7 /* О.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "О.wav"; sourceTree = "<group>"; };
+		6EEB40EC2834CCA70060C9E7 /* К.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "К.wav"; sourceTree = "<group>"; };
+		6EEB40ED2834CCA70060C9E7 /* 0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 0.wav; sourceTree = "<group>"; };
+		6EEB40EE2834CCA70060C9E7 /* 1.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 1.wav; sourceTree = "<group>"; };
+		6EEB40EF2834CCA70060C9E7 /* Question.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Question.wav; sourceTree = "<group>"; };
+		6EEB40F02834CCA70060C9E7 /* &.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "&.wav"; sourceTree = "<group>"; };
+		6EEB40F12834CCA70060C9E7 /* Л.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Л.wav"; sourceTree = "<group>"; };
+		6EEB40F22834CCA70060C9E7 /* $.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = $.wav; sourceTree = "<group>"; };
+		6EEB40F32834CCA70060C9E7 /* 3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 3.wav; sourceTree = "<group>"; };
+		6EEB40F42834CCA70060C9E7 /* 2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = 2.wav; sourceTree = "<group>"; };
+		6EEB40F52834CCA70060C9E7 /* И.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "И.wav"; sourceTree = "<group>"; };
+		6EEB40F62834CCA70060C9E7 /* Ш.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ш.wav"; sourceTree = "<group>"; };
+		6EEB40F72834CCA70060C9E7 /* Щ.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Щ.wav"; sourceTree = "<group>"; };
+		6EEB40F82834CCA70060C9E7 /* Й.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Й.wav"; sourceTree = "<group>"; };
+		6EEB40F92834CCA70060C9E7 /* Ы.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ы.wav"; sourceTree = "<group>"; };
+		6EEB40FA2834CCA70060C9E7 /* @.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "@.wav"; sourceTree = "<group>"; };
+		6EEB40FB2834CCA70060C9E7 /* Ъ.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ъ.wav"; sourceTree = "<group>"; };
+		6EEB40FD2834CCA70060C9E7 /* Colon.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Colon.wav; sourceTree = "<group>"; };
+		6EEB40FE2834CCA70060C9E7 /* Я.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Я.wav"; sourceTree = "<group>"; };
+		6EEB40FF2834CCA70060C9E7 /* Э.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Э.wav"; sourceTree = "<group>"; };
+		6EEB41002834CCA70060C9E7 /* Ь.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Ь.wav"; sourceTree = "<group>"; };
+		6EEB41012834CCA70060C9E7 /* Apostrophe.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Apostrophe.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E063ABA282CF950000EC4CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6E063AB4282CF950000EC4CC = {
+			isa = PBXGroup;
+			children = (
+				6E063ABF282CF950000EC4CC /* MorseTranslate */,
+				6E063ABE282CF950000EC4CC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6E063ABE282CF950000EC4CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E063ABD282CF950000EC4CC /* MorseTranslate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E063ABF282CF950000EC4CC /* MorseTranslate */ = {
+			isa = PBXGroup;
+			children = (
+				6E063AC0282CF950000EC4CC /* MorseTranslateApp.swift */,
+				6E063AC4282CF952000EC4CC /* Assets.xcassets */,
+				6EDB5F4828537BD000866328 /* Keyboards */,
+				6E80B44A2889E47B00A7B372 /* Tables */,
+				6E063ACE282CF96B000EC4CC /* View */,
+				6E063AD3282CF9F8000EC4CC /* Model */,
+				6EEB40C42834CCA70060C9E7 /* Sounds */,
+				6E063AC6282CF952000EC4CC /* Preview Content */,
+				6EA46D2B2859D12F005ADB5F /* Localizable.strings */,
+			);
+			path = MorseTranslate;
+			sourceTree = "<group>";
+		};
+		6E063AC6282CF952000EC4CC /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				6E063AC7282CF952000EC4CC /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		6E063ACE282CF96B000EC4CC /* View */ = {
+			isa = PBXGroup;
+			children = (
+				6E063AC2282CF950000EC4CC /* AppView.swift */,
+				6E063AD1282CF9F1000EC4CC /* AboutView.swift */,
+				6E8E879A284F238D00F36711 /* TranslateView.swift */,
+				6E4F9BF528868DBE0091D157 /* TableView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		6E063AD3282CF9F8000EC4CC /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				6E063AD5282CFA45000EC4CC /* AppModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		6E80B44A2889E47B00A7B372 /* Tables */ = {
+			isa = PBXGroup;
+			children = (
+				6E80B44B2889E4A900A7B372 /* EnglishTableView.swift */,
+				6E80B44D2889E54800A7B372 /* SpanishTableView.swift */,
+				6E80B44F2889E9AF00A7B372 /* RussianTableView.swift */,
+				6E80B4512889EDD300A7B372 /* UkranianTableView.swift */,
+			);
+			path = Tables;
+			sourceTree = "<group>";
+		};
+		6EDB5F4828537BD000866328 /* Keyboards */ = {
+			isa = PBXGroup;
+			children = (
+				6EDB5F4A28537BFC00866328 /* EnglishKeyboardView.swift */,
+				6EDB5F4C28537E2000866328 /* SpanishKeyboardView.swift */,
+				6EDB5F4E2853839400866328 /* RussianKeyboardView.swift */,
+				6EDB5F502853852500866328 /* UkranianKeyboardView.swift */,
+			);
+			path = Keyboards;
+			sourceTree = "<group>";
+		};
+		6EEB40C42834CCA70060C9E7 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				6EEB40DC2834CCA70060C9E7 /* А.wav */,
+				6EEB40E02834CCA70060C9E7 /* Б.wav */,
+				6EEB40DB2834CCA70060C9E7 /* В.wav */,
+				6EEB40D82834CCA70060C9E7 /* Г.wav */,
+				6EEB40D32834CCA70060C9E7 /* Д.wav */,
+				6EEB40D02834CCA70060C9E7 /* Е.wav */,
+				6EEB40D42834CCA70060C9E7 /* Ж.wav */,
+				6EEB40D72834CCA70060C9E7 /* З.wav */,
+				6EEB40F52834CCA70060C9E7 /* И.wav */,
+				6EEB40F82834CCA70060C9E7 /* Й.wav */,
+				6EEB40EC2834CCA70060C9E7 /* К.wav */,
+				6EEB40F12834CCA70060C9E7 /* Л.wav */,
+				6EEB40E12834CCA70060C9E7 /* М.wav */,
+				6EEB40E52834CCA70060C9E7 /* Н.wav */,
+				6EEB40EB2834CCA70060C9E7 /* О.wav */,
+				6EEB40E72834CCA70060C9E7 /* П.wav */,
+				6EEB40C62834CCA70060C9E7 /* Р.wav */,
+				6EEB40C52834CCA70060C9E7 /* С.wav */,
+				6EEB40C82834CCA70060C9E7 /* Т.wav */,
+				6EEB40CA2834CCA70060C9E7 /* У.wav */,
+				6EEB40CE2834CCA70060C9E7 /* Ф.wav */,
+				6EEB40CF2834CCA70060C9E7 /* Х.wav */,
+				6EEB40CD2834CCA70060C9E7 /* Ц.wav */,
+				6EEB40CB2834CCA70060C9E7 /* Ч.wav */,
+				6EEB40F62834CCA70060C9E7 /* Ш.wav */,
+				6EEB40F72834CCA70060C9E7 /* Щ.wav */,
+				6EEB40FB2834CCA70060C9E7 /* Ъ.wav */,
+				6EEB40F92834CCA70060C9E7 /* Ы.wav */,
+				6EEB41002834CCA70060C9E7 /* Ь.wav */,
+				6EEB40FF2834CCA70060C9E7 /* Э.wav */,
+				6E3DE41A2874104A005C138E /* Ю.wav */,
+				6EEB40FE2834CCA70060C9E7 /* Я.wav */,
+				6E73D95E2862157300393DF5 /* Á.wav */,
+				6E79A7B92879C92F00CB638E /* Ä.wav */,
+				6EA4FFC1285898640074E9AE /* É.wav */,
+				6E4F9BF328868A0F0091D157 /* Ï.wav */,
+				6EA4FFC3285898640074E9AE /* Ó.wav */,
+				6E79A7BA2879C92F00CB638E /* Ö.wav */,
+				6EA6B34428508A2900A0B7C5 /* Ç.wav */,
+				6EEB40CC2834CCA70060C9E7 /* Dot.wav */,
+				6EEB40DE2834CCA70060C9E7 /* ,.wav */,
+				6EEB40DF2834CCA70060C9E7 /* ;.wav */,
+				6EEB40FD2834CCA70060C9E7 /* Colon.wav */,
+				6EEB40EF2834CCA70060C9E7 /* Question.wav */,
+				6E73D95A2862107D00393DF5 /* ¿.wav */,
+				6EEB40E32834CCA70060C9E7 /* !.wav */,
+				6E73D95C286212A000393DF5 /* ¡.wav */,
+				6EEB41012834CCA70060C9E7 /* Apostrophe.wav */,
+				6EEB40E92834CCA70060C9E7 /* Quotes.wav */,
+				6EA6B3412850849C00A0B7C5 /* (.wav */,
+				6EA6B3402850849C00A0B7C5 /* ).wav */,
+				6EEB40D12834CCA70060C9E7 /* Slash.wav */,
+				6EEB40FA2834CCA70060C9E7 /* @.wav */,
+				6EEB40F02834CCA70060C9E7 /* &.wav */,
+				6EEB40F22834CCA70060C9E7 /* $.wav */,
+				6EEB40C92834CCA70060C9E7 /* _.wav */,
+				6EEB40DD2834CCA70060C9E7 /* -.wav */,
+				6EEB40D62834CCA70060C9E7 /* =.wav */,
+				6EEB40D52834CCA70060C9E7 /* +.wav */,
+				6EEB40EE2834CCA70060C9E7 /* 1.wav */,
+				6EEB40F42834CCA70060C9E7 /* 2.wav */,
+				6EEB40F32834CCA70060C9E7 /* 3.wav */,
+				6EEB40EA2834CCA70060C9E7 /* 4.wav */,
+				6EEB40E82834CCA70060C9E7 /* 5.wav */,
+				6EEB40E22834CCA70060C9E7 /* 6.wav */,
+				6EEB40E42834CCA70060C9E7 /* 7.wav */,
+				6EEB40DA2834CCA70060C9E7 /* 8.wav */,
+				6EEB40D92834CCA70060C9E7 /* 9.wav */,
+				6EEB40ED2834CCA70060C9E7 /* 0.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E063ABC282CF950000EC4CC /* MorseTranslate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E063ACB282CF952000EC4CC /* Build configuration list for PBXNativeTarget "MorseTranslate" */;
+			buildPhases = (
+				6E063AB9282CF950000EC4CC /* Sources */,
+				6E063ABA282CF950000EC4CC /* Frameworks */,
+				6E063ABB282CF950000EC4CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MorseTranslate;
+			productName = MorseTranslate;
+			productReference = 6E063ABD282CF950000EC4CC /* MorseTranslate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6E063AB5282CF950000EC4CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					6E063ABC282CF950000EC4CC = {
+						CreatedOnToolsVersion = 13.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 6E063AB8282CF950000EC4CC /* Build configuration list for PBXProject "MorseTranslate" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+				uk,
+			);
+			mainGroup = 6E063AB4282CF950000EC4CC;
+			productRefGroup = 6E063ABE282CF950000EC4CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E063ABC282CF950000EC4CC /* MorseTranslate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E063ABB282CF950000EC4CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E73D95F2862157300393DF5 /* Á.wav in Resources */,
+				6EEB41362834CCA70060C9E7 /* Ы.wav in Resources */,
+				6EEB41202834CCA70060C9E7 /* !.wav in Resources */,
+				6EEB41152834CCA70060C9E7 /* Г.wav in Resources */,
+				6EEB410A2834CCA70060C9E7 /* Ц.wav in Resources */,
+				6EEB412D2834CCA70060C9E7 /* &.wav in Resources */,
+				6EEB413E2834CCA70060C9E7 /* Apostrophe.wav in Resources */,
+				6EEB41102834CCA70060C9E7 /* Д.wav in Resources */,
+				6EEB41082834CCA70060C9E7 /* Ч.wav in Resources */,
+				6EEB412E2834CCA70060C9E7 /* Л.wav in Resources */,
+				6EA6B3432850849C00A0B7C5 /* (.wav in Resources */,
+				6EEB41192834CCA70060C9E7 /* А.wav in Resources */,
+				6EEB41182834CCA70060C9E7 /* В.wav in Resources */,
+				6EEB41262834CCA70060C9E7 /* Quotes.wav in Resources */,
+				6EEB413B2834CCA70060C9E7 /* Я.wav in Resources */,
+				6EEB41022834CCA70060C9E7 /* С.wav in Resources */,
+				6EEB410C2834CCA70060C9E7 /* Х.wav in Resources */,
+				6EEB41132834CCA70060C9E7 /* =.wav in Resources */,
+				6EA46D292859D12F005ADB5F /* Localizable.strings in Resources */,
+				6E4F9BF428868A0F0091D157 /* Ï.wav in Resources */,
+				6EEB41032834CCA70060C9E7 /* Р.wav in Resources */,
+				6EEB41172834CCA70060C9E7 /* 8.wav in Resources */,
+				6EEB413A2834CCA70060C9E7 /* Colon.wav in Resources */,
+				6EEB41242834CCA70060C9E7 /* П.wav in Resources */,
+				6EEB411D2834CCA70060C9E7 /* Б.wav in Resources */,
+				6EEB410D2834CCA70060C9E7 /* Е.wav in Resources */,
+				6E79A7BC2879C92F00CB638E /* Ö.wav in Resources */,
+				6EEB410E2834CCA70060C9E7 /* Slash.wav in Resources */,
+				6EEB412F2834CCA70060C9E7 /* $.wav in Resources */,
+				6EEB41052834CCA70060C9E7 /* Т.wav in Resources */,
+				6E73D95D286212A000393DF5 /* ¡.wav in Resources */,
+				6EEB41312834CCA70060C9E7 /* 2.wav in Resources */,
+				6EA4FFC4285898640074E9AE /* É.wav in Resources */,
+				6EA6B34528508A2900A0B7C5 /* Ç.wav in Resources */,
+				6EEB41372834CCA70060C9E7 /* @.wav in Resources */,
+				6EEB411C2834CCA70060C9E7 /* ;.wav in Resources */,
+				6EEB41292834CCA70060C9E7 /* К.wav in Resources */,
+				6EEB412B2834CCA70060C9E7 /* 1.wav in Resources */,
+				6EEB41142834CCA70060C9E7 /* З.wav in Resources */,
+				6EEB412A2834CCA70060C9E7 /* 0.wav in Resources */,
+				6EEB41302834CCA70060C9E7 /* 3.wav in Resources */,
+				6E3DE41B2874104A005C138E /* Ю.wav in Resources */,
+				6EEB41072834CCA70060C9E7 /* У.wav in Resources */,
+				6EEB41252834CCA70060C9E7 /* 5.wav in Resources */,
+				6EEB41092834CCA70060C9E7 /* Dot.wav in Resources */,
+				6E063AC8282CF952000EC4CC /* Preview Assets.xcassets in Resources */,
+				6EEB41352834CCA70060C9E7 /* Й.wav in Resources */,
+				6EEB41222834CCA70060C9E7 /* Н.wav in Resources */,
+				6EEB410B2834CCA70060C9E7 /* Ф.wav in Resources */,
+				6EEB41272834CCA70060C9E7 /* 4.wav in Resources */,
+				6EEB41212834CCA70060C9E7 /* 7.wav in Resources */,
+				6EA4FFC6285898640074E9AE /* Ó.wav in Resources */,
+				6EEB41322834CCA70060C9E7 /* И.wav in Resources */,
+				6EEB411F2834CCA70060C9E7 /* 6.wav in Resources */,
+				6EEB41332834CCA70060C9E7 /* Ш.wav in Resources */,
+				6EEB413D2834CCA70060C9E7 /* Ь.wav in Resources */,
+				6E79A7BB2879C92F00CB638E /* Ä.wav in Resources */,
+				6EEB411B2834CCA70060C9E7 /* ,.wav in Resources */,
+				6EEB41112834CCA70060C9E7 /* Ж.wav in Resources */,
+				6E063AC5282CF952000EC4CC /* Assets.xcassets in Resources */,
+				6EEB41282834CCA70060C9E7 /* О.wav in Resources */,
+				6EEB41342834CCA70060C9E7 /* Щ.wav in Resources */,
+				6EA6B3422850849C00A0B7C5 /* ).wav in Resources */,
+				6EEB41062834CCA70060C9E7 /* _.wav in Resources */,
+				6EEB411E2834CCA70060C9E7 /* М.wav in Resources */,
+				6EEB411A2834CCA70060C9E7 /* -.wav in Resources */,
+				6EEB41162834CCA70060C9E7 /* 9.wav in Resources */,
+				6EEB41382834CCA70060C9E7 /* Ъ.wav in Resources */,
+				6E73D95B2862107D00393DF5 /* ¿.wav in Resources */,
+				6EEB41122834CCA70060C9E7 /* +.wav in Resources */,
+				6EEB412C2834CCA70060C9E7 /* Question.wav in Resources */,
+				6EEB413C2834CCA70060C9E7 /* Э.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E063AB9282CF950000EC4CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E063AD2282CF9F1000EC4CC /* AboutView.swift in Sources */,
+				6E4F9BF628868DBE0091D157 /* TableView.swift in Sources */,
+				6E8E879B284F238D00F36711 /* TranslateView.swift in Sources */,
+				6E80B44C2889E4A900A7B372 /* EnglishTableView.swift in Sources */,
+				6EDB5F4B28537BFC00866328 /* EnglishKeyboardView.swift in Sources */,
+				6E063AC3282CF950000EC4CC /* AppView.swift in Sources */,
+				6E80B4502889E9AF00A7B372 /* RussianTableView.swift in Sources */,
+				6E063AD6282CFA45000EC4CC /* AppModel.swift in Sources */,
+				6E80B44E2889E54800A7B372 /* SpanishTableView.swift in Sources */,
+				6EDB5F4D28537E2000866328 /* SpanishKeyboardView.swift in Sources */,
+				6E063AC1282CF950000EC4CC /* MorseTranslateApp.swift in Sources */,
+				6EDB5F512853852500866328 /* UkranianKeyboardView.swift in Sources */,
+				6EDB5F4F2853839400866328 /* RussianKeyboardView.swift in Sources */,
+				6E80B4522889EDD300A7B372 /* UkranianTableView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		6EA46D2B2859D12F005ADB5F /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6EA46D2A2859D12F005ADB5F /* en */,
+				6EA46D2C2859D131005ADB5F /* ru */,
+				6E73D95928620CEF00393DF5 /* uk */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6E063AC9282CF952000EC4CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6E063ACA282CF952000EC4CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6E063ACC282CF952000EC4CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MorseTranslate/Preview Content\"";
+				DEVELOPMENT_TEAM = 9Y5Z8ZLL9Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = JDS.MorseTranslate;
+				PRODUCT_NAME = MorseTranslate;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E063ACD282CF952000EC4CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MorseTranslate/Preview Content\"";
+				DEVELOPMENT_TEAM = 9Y5Z8ZLL9Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = JDS.MorseTranslate;
+				PRODUCT_NAME = MorseTranslate;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E063AB8282CF950000EC4CC /* Build configuration list for PBXProject "MorseTranslate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E063AC9282CF952000EC4CC /* Debug */,
+				6E063ACA282CF952000EC4CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E063ACB282CF952000EC4CC /* Build configuration list for PBXNativeTarget "MorseTranslate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E063ACC282CF952000EC4CC /* Debug */,
+				6E063ACD282CF952000EC4CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6E063AB5282CF950000EC4CC /* Project object */;
+}

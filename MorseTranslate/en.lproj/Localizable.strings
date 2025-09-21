@@ -1,0 +1,15 @@
+/* 
+  Localizable.strings
+  MorseTranslate
+
+  Created by Artem Karpenko on 15.06.2022.
+  
+*/
+
+"Title1" = "Morse Keyboard";
+"Title2" = "About";
+"Title3" = "Translate Sentences";
+"InputText" = "Input";
+"OutputText" = "Output";
+"PlaySoundText" = "Play";
+"About" = "How to use:\n\n1) Choose the language with picker on the top\n2) Start click on buttons with letters, numbers and symbols.\n\nTranslate Sentences (Circle Arrows):\n\n1) Write anything you want and you have translate.\n\n2) If you want to play sound, click on (Play)\n\nMore:\n\nWhen you choose language:\n🇺🇸 - English\n🇪🇸 - Spanish\n🇷🇺 - Russian\n🇺🇦 - Ukrainian";
